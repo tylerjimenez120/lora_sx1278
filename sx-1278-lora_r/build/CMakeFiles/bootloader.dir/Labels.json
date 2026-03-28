@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

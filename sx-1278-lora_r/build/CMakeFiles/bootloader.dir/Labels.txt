@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/CMakeFiles/bootloader
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/CMakeFiles/bootloader.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/CMakeFiles/bootloader-complete.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

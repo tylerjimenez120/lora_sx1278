@@ -1,0 +1,1059 @@
+Command: /home/tyler-jmz/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/tyler-jmz/esp/v5.5/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/sx-1278-lora_r.elf /home/tyler-jmz/esp/codigos-tyler/examples/lora_sx1278/sx-1278-lora_r/build/bootloader/bootloader.elf -m '/home/tyler-jmz/.espressif/python_env/idf5.5_py3.10_env/bin/python' '/home/tyler-jmz/esp/v5.5/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Mar 26 2026 12:13:22[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0ba58h ( 47704) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=0001ba80 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=0001baa8 vaddr=3ffb0000 size=02550h (  9552) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=0001e000 vaddr=40080000 size=02018h (  8216) load[0m
+[0;32mI (119) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=16fc0h ( 94144) map[0m
+[0;32mI (156) esp_image: segment 5: paddr=00036fe8 vaddr=40082018 size=0cee0h ( 52960) load[0m
+[0;32mI (184) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (184) boot: Disabling RNG early entropy source...[0m
+[0;32mI (194) cpu_start: Multicore app[0m
+[0;32mI (203) cpu_start: Pro cpu start user code[0m
+[0;32mI (203) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (203) app_init: Application information:[0m
+[0;32mI (203) app_init: Project name:     sx-1278-lora_r[0m
+[0;32mI (207) app_init: App version:      1[0m
+[0;32mI (211) app_init: Compile time:     Mar 26 2026 12:13:17[0m
+[0;32mI (216) app_init: ELF file SHA256:  380c233b8...[0m
+[0;32mI (220) app_init: ESP-IDF:          v5.5-dirty[0m
+[0;32mI (224) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (228) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (232) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (236) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (242) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (247) heap_init: At 3FFB2E60 len 0002D1A0 (180 KiB): DRAM[0m
+[0;32mI (253) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (258) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (264) heap_init: At 4008EEF8 len 00011108 (68 KiB): IRAM[0m
+[0;33mW (270) spi_flash: boya detected but related driver is not linked, please check option `SPI_FLASH_SUPPORT_BOYA_CHIP`[0m
+[0;32mI (279) spi_flash: detected chip: generic[0m
+[0;32mI (283) spi_flash: flash io: dio[0m
+[0;32mI (286) main_task: Started on CPU0[0m
+[0;32mI (296) main_task: Calling app_main()[0m
+[0;32mI (296) MAIN: === ESP32 LoRa RX — Fase 1 ===[0m
+[0;32mI (316) SX1278: SX1278 detectado | version=0x12[0m
+[0;32mI (326) SX1278: LoRa RX listo | 433 MHz | SF9 | BW125 kHz | CR4/5[0m
+[0;32mI (326) LORA_RX: Tarea RX iniciada[0m
+[0;32mI (326) main_task: Returned from app_main()[0m
+[0;32mI (51926) LORA_RX: ✅ 'ID:01,T:25.3,SEQ:1'[0m
+[0;32mI (51926) LORA_RX:    RSSI=-106 dBm | SNR=-3.0 dB | 18 bytes[0m
+[0;32mI (57106) LORA_RX: ✅ 'ID:01,T:25.6,SEQ:2'[0m
+[0;32mI (57106) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 18 bytes[0m
+[0;32mI (62286) LORA_RX: ✅ 'ID:01,T:25.9,SEQ:3'[0m
+[0;32mI (62286) LORA_RX:    RSSI=-111 dBm | SNR=-10.0 dB | 18 bytes[0m
+[0;32mI (67466) LORA_RX: ✅ 'ID:01,T:26.2,SEQ:4'[0m
+[0;32mI (67466) LORA_RX:    RSSI=-109 dBm | SNR=-7.0 dB | 18 bytes[0m
+[0;32mI (72646) LORA_RX: ✅ 'ID:01,T:26.5,SEQ:5'[0m
+[0;32mI (72646) LORA_RX:    RSSI=-110 dBm | SNR=-6.0 dB | 18 bytes[0m
+[0;32mI (77826) LORA_RX: ✅ 'ID:01,T:26.8,SEQ:6'[0m
+[0;32mI (77826) LORA_RX:    RSSI=-108 dBm | SNR=-8.2 dB | 18 bytes[0m
+[0;32mI (83006) LORA_RX: ✅ 'ID:01,T:27.1,SEQ:7'[0m
+[0;32mI (83006) LORA_RX:    RSSI=-108 dBm | SNR=-7.5 dB | 18 bytes[0m
+[0;32mI (88186) LORA_RX: ✅ 'ID:01,T:27.4,SEQ:8'[0m
+[0;32mI (88186) LORA_RX:    RSSI=-111 dBm | SNR=-10.2 dB | 18 bytes[0m
+[0;32mI (93366) LORA_RX: ✅ 'ID:01,T:27.7,SEQ:9'[0m
+[0;32mI (93366) LORA_RX:    RSSI=-111 dBm | SNR=-11.8 dB | 18 bytes[0m
+[0;32mI (98546) LORA_RX: ✅ 'ID:01,T:28.0,SEQ:10'[0m
+[0;32mI (98546) LORA_RX:    RSSI=-109 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (98546) LORA_RX: 📊 OK=10 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (103726) LORA_RX: ✅ 'ID:01,T:28.3,SEQ:11'[0m
+[0;32mI (103726) LORA_RX:    RSSI=-108 dBm | SNR=-9.5 dB | 19 bytes[0m
+[0;32mI (108906) LORA_RX: ✅ 'ID:01,T:28.6,SEQ:12'[0m
+[0;32mI (108906) LORA_RX:    RSSI=-107 dBm | SNR=-9.5 dB | 19 bytes[0m
+[0;32mI (114086) LORA_RX: ✅ 'ID:01,T:28.9,SEQ:13'[0m
+[0;32mI (114086) LORA_RX:    RSSI=-108 dBm | SNR=-9.2 dB | 19 bytes[0m
+[0;32mI (119266) LORA_RX: ✅ 'ID:01,T:29.2,SEQ:14'[0m
+[0;32mI (119266) LORA_RX:    RSSI=-109 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (124446) LORA_RX: ✅ 'ID:01,T:29.5,SEQ:15'[0m
+[0;32mI (124446) LORA_RX:    RSSI=-107 dBm | SNR=-9.5 dB | 19 bytes[0m
+[0;32mI (129626) LORA_RX: ✅ 'ID:01,T:29.8,SEQ:16'[0m
+[0;32mI (129626) LORA_RX:    RSSI=-108 dBm | SNR=-9.8 dB | 19 bytes[0m
+[0;32mI (134806) LORA_RX: ✅ 'ID:01,T:30.1,SEQ:17'[0m
+[0;32mI (134806) LORA_RX:    RSSI=-108 dBm | SNR=-9.8 dB | 19 bytes[0m
+[0;32mI (139986) LORA_RX: ✅ 'ID:01,T:30.4,SEQ:18'[0m
+[0;32mI (139986) LORA_RX:    RSSI=-109 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (145166) LORA_RX: ✅ 'ID:01,T:30.7,SEQ:19'[0m
+[0;32mI (145166) LORA_RX:    RSSI=-108 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (150346) LORA_RX: ✅ 'ID:01,T:31.0,SEQ:20'[0m
+[0;32mI (150346) LORA_RX:    RSSI=-108 dBm | SNR=-9.8 dB | 19 bytes[0m
+[0;32mI (150356) LORA_RX: 📊 OK=20 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (155536) LORA_RX: ✅ 'ID:01,T:31.3,SEQ:21'[0m
+[0;32mI (155536) LORA_RX:    RSSI=-107 dBm | SNR=-9.8 dB | 19 bytes[0m
+[0;32mI (160716) LORA_RX: ✅ 'ID:01,T:31.6,SEQ:22'[0m
+[0;32mI (160716) LORA_RX:    RSSI=-107 dBm | SNR=-9.2 dB | 19 bytes[0m
+[0;32mI (165896) LORA_RX: ✅ 'ID:01,T:31.9,SEQ:23'[0m
+[0;32mI (165896) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (171076) LORA_RX: ✅ 'ID:01,T:32.2,SEQ:24'[0m
+[0;32mI (171076) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (176256) LORA_RX: ✅ 'ID:01,T:32.5,SEQ:25'[0m
+[0;32mI (176256) LORA_RX:    RSSI=-107 dBm | SNR=-9.0 dB | 19 bytes[0m
+[0;32mI (181436) LORA_RX: ✅ 'ID:01,T:32.8,SEQ:26'[0m
+[0;32mI (181436) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (186616) LORA_RX: ✅ 'ID:01,T:33.1,SEQ:27'[0m
+[0;32mI (186616) LORA_RX:    RSSI=-106 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (191796) LORA_RX: ✅ 'ID:01,T:33.4,SEQ:28'[0m
+[0;32mI (191796) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 19 bytes[0m
+[0;32mI (196976) LORA_RX: ✅ 'ID:01,T:33.7,SEQ:29'[0m
+[0;32mI (196976) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (202156) LORA_RX: ✅ 'ID:01,T:34.0,SEQ:30'[0m
+[0;32mI (202156) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (202156) LORA_RX: 📊 OK=30 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (207336) LORA_RX: ✅ 'ID:01,T:34.3,SEQ:31'[0m
+[0;32mI (207336) LORA_RX:    RSSI=-106 dBm | SNR=-6.5 dB | 19 bytes[0m
+[0;32mI (212516) LORA_RX: ✅ 'ID:01,T:34.6,SEQ:32'[0m
+[0;32mI (212516) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (217696) LORA_RX: ✅ 'ID:01,T:34.9,SEQ:33'[0m
+[0;32mI (217696) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 19 bytes[0m
+[0;32mI (222876) LORA_RX: ✅ 'ID:01,T:35.0,SEQ:34'[0m
+[0;32mI (222876) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (228056) LORA_RX: ✅ 'ID:01,T:34.7,SEQ:35'[0m
+[0;32mI (228056) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (233236) LORA_RX: ✅ 'ID:01,T:34.4,SEQ:36'[0m
+[0;32mI (233236) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (238416) LORA_RX: ✅ 'ID:01,T:34.1,SEQ:37'[0m
+[0;32mI (238416) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (243596) LORA_RX: ✅ 'ID:01,T:33.8,SEQ:38'[0m
+[0;32mI (243596) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (248776) LORA_RX: ✅ 'ID:01,T:33.5,SEQ:39'[0m
+[0;32mI (248776) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (253956) LORA_RX: ✅ 'ID:01,T:33.2,SEQ:40'[0m
+[0;32mI (253956) LORA_RX:    RSSI=-105 dBm | SNR=-5.2 dB | 19 bytes[0m
+[0;32mI (253956) LORA_RX: 📊 OK=40 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (259136) LORA_RX: ✅ 'ID:01,T:32.9,SEQ:41'[0m
+[0;32mI (259136) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (264316) LORA_RX: ✅ 'ID:01,T:32.6,SEQ:42'[0m
+[0;32mI (264316) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (269496) LORA_RX: ✅ 'ID:01,T:32.3,SEQ:43'[0m
+[0;32mI (269496) LORA_RX:    RSSI=-106 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (274676) LORA_RX: ✅ 'ID:01,T:32.0,SEQ:44'[0m
+[0;32mI (274676) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (279856) LORA_RX: ✅ 'ID:01,T:31.7,SEQ:45'[0m
+[0;32mI (279856) LORA_RX:    RSSI=-105 dBm | SNR=-3.2 dB | 19 bytes[0m
+[0;32mI (285036) LORA_RX: ✅ 'ID:01,T:31.4,SEQ:46'[0m
+[0;32mI (285036) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (290216) LORA_RX: ✅ 'ID:01,T:31.1,SEQ:47'[0m
+[0;32mI (290216) LORA_RX:    RSSI=-105 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (295396) LORA_RX: ✅ 'ID:01,T:30.8,SEQ:48'[0m
+[0;32mI (295396) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (300576) LORA_RX: ✅ 'ID:01,T:30.5,SEQ:49'[0m
+[0;32mI (300576) LORA_RX:    RSSI=-106 dBm | SNR=-5.2 dB | 19 bytes[0m
+[0;32mI (305756) LORA_RX: ✅ 'ID:01,T:30.2,SEQ:50'[0m
+[0;32mI (305756) LORA_RX:    RSSI=-105 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (305756) LORA_RX: 📊 OK=50 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (310936) LORA_RX: ✅ 'ID:01,T:29.9,SEQ:51'[0m
+[0;32mI (310936) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (316116) LORA_RX: ✅ 'ID:01,T:29.6,SEQ:52'[0m
+[0;32mI (316116) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (321296) LORA_RX: ✅ 'ID:01,T:29.3,SEQ:53'[0m
+[0;32mI (321296) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (326476) LORA_RX: ✅ 'ID:01,T:29.0,SEQ:54'[0m
+[0;32mI (326476) LORA_RX:    RSSI=-106 dBm | SNR=-6.5 dB | 19 bytes[0m
+[0;32mI (331656) LORA_RX: ✅ 'ID:01,T:28.7,SEQ:55'[0m
+[0;32mI (331656) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (336836) LORA_RX: ✅ 'ID:01,T:28.4,SEQ:56'[0m
+[0;32mI (336836) LORA_RX:    RSSI=-107 dBm | SNR=-6.0 dB | 19 bytes[0m
+[0;32mI (342016) LORA_RX: ✅ 'ID:01,T:28.1,SEQ:57'[0m
+[0;32mI (342016) LORA_RX:    RSSI=-106 dBm | SNR=-6.2 dB | 19 bytes[0m
+[0;32mI (347196) LORA_RX: ✅ 'ID:01,T:27.8,SEQ:58'[0m
+[0;32mI (347196) LORA_RX:    RSSI=-106 dBm | SNR=-4.2 dB | 19 bytes[0m
+[0;32mI (352376) LORA_RX: ✅ 'ID:01,T:27.5,SEQ:59'[0m
+[0;32mI (352376) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (357556) LORA_RX: ✅ 'ID:01,T:27.2,SEQ:60'[0m
+[0;32mI (357556) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (357556) LORA_RX: 📊 OK=60 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (362736) LORA_RX: ✅ 'ID:01,T:26.9,SEQ:61'[0m
+[0;32mI (362736) LORA_RX:    RSSI=-106 dBm | SNR=-6.5 dB | 19 bytes[0m
+[0;32mI (367916) LORA_RX: ✅ 'ID:01,T:26.6,SEQ:62'[0m
+[0;32mI (367916) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (373096) LORA_RX: ✅ 'ID:01,T:26.3,SEQ:63'[0m
+[0;32mI (373096) LORA_RX:    RSSI=-106 dBm | SNR=-5.2 dB | 19 bytes[0m
+[0;32mI (378276) LORA_RX: ✅ 'ID:01,T:26.0,SEQ:64'[0m
+[0;32mI (378276) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (383456) LORA_RX: ✅ 'ID:01,T:25.7,SEQ:65'[0m
+[0;32mI (383456) LORA_RX:    RSSI=-105 dBm | SNR=-4.2 dB | 19 bytes[0m
+[0;32mI (388636) LORA_RX: ✅ 'ID:01,T:25.4,SEQ:66'[0m
+[0;32mI (388636) LORA_RX:    RSSI=-106 dBm | SNR=-6.0 dB | 19 bytes[0m
+[0;32mI (393816) LORA_RX: ✅ 'ID:01,T:25.1,SEQ:67'[0m
+[0;32mI (393816) LORA_RX:    RSSI=-106 dBm | SNR=-5.0 dB | 19 bytes[0m
+[0;32mI (398996) LORA_RX: ✅ 'ID:01,T:24.8,SEQ:68'[0m
+[0;32mI (398996) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (404176) LORA_RX: ✅ 'ID:01,T:24.5,SEQ:69'[0m
+[0;32mI (404176) LORA_RX:    RSSI=-106 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (409356) LORA_RX: ✅ 'ID:01,T:24.2,SEQ:70'[0m
+[0;32mI (409356) LORA_RX:    RSSI=-107 dBm | SNR=-6.0 dB | 19 bytes[0m
+[0;32mI (409356) LORA_RX: 📊 OK=70 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (414536) LORA_RX: ✅ 'ID:01,T:23.9,SEQ:71'[0m
+[0;32mI (414536) LORA_RX:    RSSI=-106 dBm | SNR=-5.0 dB | 19 bytes[0m
+[0;32mI (419716) LORA_RX: ✅ 'ID:01,T:23.6,SEQ:72'[0m
+[0;32mI (419716) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (424896) LORA_RX: ✅ 'ID:01,T:23.3,SEQ:73'[0m
+[0;32mI (424896) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (430076) LORA_RX: ✅ 'ID:01,T:23.0,SEQ:74'[0m
+[0;32mI (430076) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (435256) LORA_RX: ✅ 'ID:01,T:22.7,SEQ:75'[0m
+[0;32mI (435256) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (440436) LORA_RX: ✅ 'ID:01,T:22.4,SEQ:76'[0m
+[0;32mI (440436) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (445616) LORA_RX: ✅ 'ID:01,T:22.1,SEQ:77'[0m
+[0;32mI (445616) LORA_RX:    RSSI=-106 dBm | SNR=-4.5 dB | 19 bytes[0m
+[0;32mI (450796) LORA_RX: ✅ 'ID:01,T:21.8,SEQ:78'[0m
+[0;32mI (450796) LORA_RX:    RSSI=-107 dBm | SNR=-4.8 dB | 19 bytes[0m
+[0;32mI (455976) LORA_RX: ✅ 'ID:01,T:21.5,SEQ:79'[0m
+[0;32mI (455976) LORA_RX:    RSSI=-104 dBm | SNR=-1.8 dB | 19 bytes[0m
+[0;32mI (461156) LORA_RX: ✅ 'ID:01,T:21.2,SEQ:80'[0m
+[0;32mI (461156) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (461166) LORA_RX: 📊 OK=80 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (466336) LORA_RX: ✅ 'ID:01,T:20.9,SEQ:81'[0m
+[0;32mI (466346) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (471526) LORA_RX: ✅ 'ID:01,T:20.6,SEQ:82'[0m
+[0;32mI (471526) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 19 bytes[0m
+[0;32mI (476706) LORA_RX: ✅ 'ID:01,T:20.3,SEQ:83'[0m
+[0;32mI (476706) LORA_RX:    RSSI=-106 dBm | SNR=-6.8 dB | 19 bytes[0m
+[0;32mI (481886) LORA_RX: ✅ 'ID:01,T:20.0,SEQ:84'[0m
+[0;32mI (481886) LORA_RX:    RSSI=-107 dBm | SNR=-6.0 dB | 19 bytes[0m
+[0;32mI (487066) LORA_RX: ✅ 'ID:01,T:19.7,SEQ:85'[0m
+[0;32mI (487066) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (492246) LORA_RX: ✅ 'ID:01,T:19.4,SEQ:86'[0m
+[0;32mI (492246) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (497426) LORA_RX: ✅ 'ID:01,T:19.1,SEQ:87'[0m
+[0;32mI (497426) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (502606) LORA_RX: ✅ 'ID:01,T:18.8,SEQ:88'[0m
+[0;32mI (502606) LORA_RX:    RSSI=-105 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (507786) LORA_RX: ✅ 'ID:01,T:18.5,SEQ:89'[0m
+[0;32mI (507786) LORA_RX:    RSSI=-107 dBm | SNR=-6.8 dB | 19 bytes[0m
+[0;32mI (512966) LORA_RX: ✅ 'ID:01,T:18.2,SEQ:90'[0m
+[0;32mI (512966) LORA_RX:    RSSI=-106 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (512966) LORA_RX: 📊 OK=90 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (518146) LORA_RX: ✅ 'ID:01,T:18.0,SEQ:91'[0m
+[0;32mI (518146) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 19 bytes[0m
+[0;32mI (523326) LORA_RX: ✅ 'ID:01,T:18.3,SEQ:92'[0m
+[0;32mI (523326) LORA_RX:    RSSI=-106 dBm | SNR=-6.0 dB | 19 bytes[0m
+[0;32mI (528506) LORA_RX: ✅ 'ID:01,T:18.6,SEQ:93'[0m
+[0;32mI (528506) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (533686) LORA_RX: ✅ 'ID:01,T:18.9,SEQ:94'[0m
+[0;32mI (533686) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (538866) LORA_RX: ✅ 'ID:01,T:19.2,SEQ:95'[0m
+[0;32mI (538866) LORA_RX:    RSSI=-106 dBm | SNR=-6.2 dB | 19 bytes[0m
+[0;32mI (544046) LORA_RX: ✅ 'ID:01,T:19.5,SEQ:96'[0m
+[0;32mI (544046) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (549226) LORA_RX: ✅ 'ID:01,T:19.8,SEQ:97'[0m
+[0;32mI (549226) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (554406) LORA_RX: ✅ 'ID:01,T:20.1,SEQ:98'[0m
+[0;32mI (554406) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 19 bytes[0m
+[0;32mI (559586) LORA_RX: ✅ 'ID:01,T:20.4,SEQ:99'[0m
+[0;32mI (559586) LORA_RX:    RSSI=-106 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (564766) LORA_RX: ✅ 'ID:01,T:20.7,SEQ:100'[0m
+[0;32mI (564766) LORA_RX:    RSSI=-107 dBm | SNR=-5.5 dB | 20 bytes[0m
+[0;32mI (564766) LORA_RX: 📊 OK=100 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (569946) LORA_RX: ✅ 'ID:01,T:21.0,SEQ:101'[0m
+[0;32mI (569946) LORA_RX:    RSSI=-105 dBm | SNR=-6.8 dB | 20 bytes[0m
+[0;32mI (575126) LORA_RX: ✅ 'ID:01,T:21.3,SEQ:102'[0m
+[0;32mI (575126) LORA_RX:    RSSI=-105 dBm | SNR=-1.5 dB | 20 bytes[0m
+[0;32mI (580306) LORA_RX: ✅ 'ID:01,T:21.6,SEQ:103'[0m
+[0;32mI (580306) LORA_RX:    RSSI=-107 dBm | SNR=-5.2 dB | 20 bytes[0m
+[0;32mI (585486) LORA_RX: ✅ 'ID:01,T:21.9,SEQ:104'[0m
+[0;32mI (585486) LORA_RX:    RSSI=-105 dBm | SNR=-6.5 dB | 20 bytes[0m
+[0;32mI (590666) LORA_RX: ✅ 'ID:01,T:22.2,SEQ:105'[0m
+[0;32mI (590666) LORA_RX:    RSSI=-106 dBm | SNR=-5.0 dB | 20 bytes[0m
+[0;32mI (595846) LORA_RX: ✅ 'ID:01,T:22.5,SEQ:106'[0m
+[0;32mI (595846) LORA_RX:    RSSI=-106 dBm | SNR=-4.2 dB | 20 bytes[0m
+[0;32mI (601026) LORA_RX: ✅ 'ID:01,T:22.8,SEQ:107'[0m
+[0;32mI (601026) LORA_RX:    RSSI=-106 dBm | SNR=-4.2 dB | 20 bytes[0m
+[0;32mI (606206) LORA_RX: ✅ 'ID:01,T:23.1,SEQ:108'[0m
+[0;32mI (606206) LORA_RX:    RSSI=-107 dBm | SNR=-6.0 dB | 20 bytes[0m
+[0;32mI (611386) LORA_RX: ✅ 'ID:01,T:23.4,SEQ:109'[0m
+[0;32mI (611386) LORA_RX:    RSSI=-105 dBm | SNR=-3.8 dB | 20 bytes[0m
+[0;32mI (616566) LORA_RX: ✅ 'ID:01,T:23.7,SEQ:110'[0m
+[0;32mI (616566) LORA_RX:    RSSI=-106 dBm | SNR=-6.8 dB | 20 bytes[0m
+[0;32mI (616566) LORA_RX: 📊 OK=110 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (621746) LORA_RX: ✅ 'ID:01,T:24.0,SEQ:111'[0m
+[0;32mI (621746) LORA_RX:    RSSI=-106 dBm | SNR=-6.0 dB | 20 bytes[0m
+[0;32mI (626926) LORA_RX: ✅ 'ID:01,T:24.3,SEQ:112'[0m
+[0;32mI (626926) LORA_RX:    RSSI=-108 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (632106) LORA_RX: ✅ 'ID:01,T:24.6,SEQ:113'[0m
+[0;32mI (632106) LORA_RX:    RSSI=-106 dBm | SNR=-6.2 dB | 20 bytes[0m
+[0;32mI (637286) LORA_RX: ✅ 'ID:01,T:24.9,SEQ:114'[0m
+[0;32mI (637286) LORA_RX:    RSSI=-106 dBm | SNR=-5.0 dB | 20 bytes[0m
+[0;32mI (642466) LORA_RX: ✅ 'ID:01,T:25.2,SEQ:115'[0m
+[0;32mI (642466) LORA_RX:    RSSI=-106 dBm | SNR=-4.2 dB | 20 bytes[0m
+[0;32mI (647646) LORA_RX: ✅ 'ID:01,T:25.5,SEQ:116'[0m
+[0;32mI (647646) LORA_RX:    RSSI=-105 dBm | SNR=-4.5 dB | 20 bytes[0m
+[0;32mI (652826) LORA_RX: ✅ 'ID:01,T:25.8,SEQ:117'[0m
+[0;32mI (652826) LORA_RX:    RSSI=-106 dBm | SNR=-5.8 dB | 20 bytes[0m
+[0;32mI (658006) LORA_RX: ✅ 'ID:01,T:26.1,SEQ:118'[0m
+[0;32mI (658006) LORA_RX:    RSSI=-105 dBm | SNR=-2.8 dB | 20 bytes[0m
+[0;32mI (663186) LORA_RX: ✅ 'ID:01,T:26.4,SEQ:119'[0m
+[0;32mI (663186) LORA_RX:    RSSI=-106 dBm | SNR=-6.8 dB | 20 bytes[0m
+[0;32mI (668366) LORA_RX: ✅ 'ID:01,T:26.7,SEQ:120'[0m
+[0;32mI (668366) LORA_RX:    RSSI=-106 dBm | SNR=-2.8 dB | 20 bytes[0m
+[0;32mI (668366) LORA_RX: 📊 OK=120 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (673546) LORA_RX: ✅ 'ID:01,T:27.0,SEQ:121'[0m
+[0;32mI (673546) LORA_RX:    RSSI=-107 dBm | SNR=-4.2 dB | 20 bytes[0m
+[0;32mI (678726) LORA_RX: ✅ 'ID:01,T:27.3,SEQ:122'[0m
+[0;32mI (678726) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 20 bytes[0m
+[0;32mI (683906) LORA_RX: ✅ 'ID:01,T:27.6,SEQ:123'[0m
+[0;32mI (683906) LORA_RX:    RSSI=-108 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (689086) LORA_RX: ✅ 'ID:01,T:27.9,SEQ:124'[0m
+[0;32mI (689086) LORA_RX:    RSSI=-106 dBm | SNR=-6.5 dB | 20 bytes[0m
+[0;32mI (694266) LORA_RX: ✅ 'ID:01,T:28.2,SEQ:125'[0m
+[0;32mI (694266) LORA_RX:    RSSI=-107 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (699446) LORA_RX: ✅ 'ID:01,T:28.5,SEQ:126'[0m
+[0;32mI (699446) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (704626) LORA_RX: ✅ 'ID:01,T:28.8,SEQ:127'[0m
+[0;32mI (704626) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (709806) LORA_RX: ✅ 'ID:01,T:29.1,SEQ:128'[0m
+[0;32mI (709806) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (714986) LORA_RX: ✅ 'ID:01,T:29.4,SEQ:129'[0m
+[0;32mI (714986) LORA_RX:    RSSI=-107 dBm | SNR=-6.8 dB | 20 bytes[0m
+[0;32mI (720166) LORA_RX: ✅ 'ID:01,T:29.7,SEQ:130'[0m
+[0;32mI (720166) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (720166) LORA_RX: 📊 OK=130 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (725346) LORA_RX: ✅ 'ID:01,T:30.0,SEQ:131'[0m
+[0;32mI (725346) LORA_RX:    RSSI=-107 dBm | SNR=-5.2 dB | 20 bytes[0m
+[0;32mI (730526) LORA_RX: ✅ 'ID:01,T:30.3,SEQ:132'[0m
+[0;32mI (730526) LORA_RX:    RSSI=-109 dBm | SNR=-9.0 dB | 20 bytes[0m
+[0;32mI (735706) LORA_RX: ✅ 'ID:01,T:30.6,SEQ:133'[0m
+[0;32mI (735706) LORA_RX:    RSSI=-107 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (740886) LORA_RX: ✅ 'ID:01,T:30.9,SEQ:134'[0m
+[0;32mI (740886) LORA_RX:    RSSI=-107 dBm | SNR=-9.5 dB | 20 bytes[0m
+[0;32mI (746066) LORA_RX: ✅ 'ID:01,T:31.2,SEQ:135'[0m
+[0;32mI (746066) LORA_RX:    RSSI=-111 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (751246) LORA_RX: ✅ 'ID:01,T:31.5,SEQ:136'[0m
+[0;32mI (751246) LORA_RX:    RSSI=-109 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (756426) LORA_RX: ✅ 'ID:01,T:31.8,SEQ:137'[0m
+[0;32mI (756426) LORA_RX:    RSSI=-110 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (761606) LORA_RX: ✅ 'ID:01,T:32.1,SEQ:138'[0m
+[0;32mI (761606) LORA_RX:    RSSI=-109 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (766786) LORA_RX: ✅ 'ID:01,T:32.4,SEQ:139'[0m
+[0;32mI (766796) LORA_RX:    RSSI=-109 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (771976) LORA_RX: ✅ 'ID:01,T:32.7,SEQ:140'[0m
+[0;32mI (771976) LORA_RX:    RSSI=-110 dBm | SNR=-6.5 dB | 20 bytes[0m
+[0;32mI (771976) LORA_RX: 📊 OK=140 | Perdidos=0 | Éxito=100.0%[0m
+[0;32mI (777156) LORA_RX: ✅ 'ID:01,T:33.0,SEQ:141'[0m
+[0;32mI (777156) LORA_RX:    RSSI=-108 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (782336) LORA_RX: ✅ 'ID:01,T:33.3,SEQ:142'[0m
+[0;32mI (782336) LORA_RX:    RSSI=-107 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (787516) LORA_RX: ✅ 'ID:01,T:33.6,SEQ:143'[0m
+[0;32mI (787516) LORA_RX:    RSSI=-108 dBm | SNR=-9.0 dB | 20 bytes[0m
+[0;32mI (792696) LORA_RX: ✅ 'ID:01,T:33.9,SEQ:144'[0m
+[0;32mI (792696) LORA_RX:    RSSI=-108 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (797876) LORA_RX: ✅ 'ID:01,T:34.2,SEQ:145'[0m
+[0;32mI (797876) LORA_RX:    RSSI=-107 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (803056) LORA_RX: ✅ 'ID:01,T:34.5,SEQ:146'[0m
+[0;32mI (803056) LORA_RX:    RSSI=-105 dBm | SNR=-4.5 dB | 20 bytes[0m
+[0;32mI (808236) LORA_RX: ✅ 'ID:01,T:34.8,SEQ:147'[0m
+[0;32mI (808236) LORA_RX:    RSSI=-109 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (813416) LORA_RX: ✅ 'ID:01,T:35.0,SEQ:148'[0m
+[0;32mI (813416) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (818596) LORA_RX: ✅ 'ID:01,T:34.7,SEQ:149'[0m
+[0;32mI (818596) LORA_RX:    RSSI=-106 dBm | SNR=-5.5 dB | 20 bytes[0m
+[0;32mI (823776) LORA_RX: ✅ 'ID:01,T:34.4,SEQ:150'[0m
+[0;32mI (823776) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (823776) LORA_RX: 📊 OK=150 | Perdidos=0 | Éxito=100.0%[0m
+[0;33mW (834136) LORA_RX: ⚠️  1 perdido(s) | SEQ 150 → 152[0m
+[0;32mI (834136) LORA_RX: ✅ 'ID:01,T:33.8,SEQ:152'[0m
+[0;32mI (834136) LORA_RX:    RSSI=-107 dBm | SNR=-6.5 dB | 20 bytes[0m
+[0;32mI (839316) LORA_RX: ✅ 'ID:01,T:33.5,SEQ:153'[0m
+[0;32mI (839316) LORA_RX:    RSSI=-106 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (844496) LORA_RX: ✅ 'ID:01,T:33.2,SEQ:154'[0m
+[0;32mI (844496) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (849676) LORA_RX: ✅ 'ID:01,T:32.9,SEQ:155'[0m
+[0;32mI (849676) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (854856) LORA_RX: ✅ 'ID:01,T:32.6,SEQ:156'[0m
+[0;32mI (854856) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (860036) LORA_RX: ✅ 'ID:01,T:32.3,SEQ:157'[0m
+[0;32mI (860036) LORA_RX:    RSSI=-106 dBm | SNR=-6.8 dB | 20 bytes[0m
+[0;32mI (865216) LORA_RX: ✅ 'ID:01,T:32.0,SEQ:158'[0m
+[0;32mI (865216) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (870396) LORA_RX: ✅ 'ID:01,T:31.7,SEQ:159'[0m
+[0;32mI (870396) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (875576) LORA_RX: ✅ 'ID:01,T:31.4,SEQ:160'[0m
+[0;32mI (875576) LORA_RX:    RSSI=-107 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (880756) LORA_RX: ✅ 'ID:01,T:31.1,SEQ:161'[0m
+[0;32mI (880756) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (880756) LORA_RX: 📊 OK=160 | Perdidos=1 | Éxito=99.4%[0m
+[0;32mI (885936) LORA_RX: ✅ 'ID:01,T:30.8,SEQ:162'[0m
+[0;32mI (885936) LORA_RX:    RSSI=-107 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (891116) LORA_RX: ✅ 'ID:01,T:30.5,SEQ:163'[0m
+[0;32mI (891116) LORA_RX:    RSSI=-107 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (896296) LORA_RX: ✅ 'ID:01,T:30.2,SEQ:164'[0m
+[0;32mI (896296) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (901476) LORA_RX: ✅ 'ID:01,T:29.9,SEQ:165'[0m
+[0;32mI (901476) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (906656) LORA_RX: ✅ 'ID:01,T:29.6,SEQ:166'[0m
+[0;32mI (906656) LORA_RX:    RSSI=-107 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (911836) LORA_RX: ✅ 'ID:01,T:29.3,SEQ:167'[0m
+[0;32mI (911836) LORA_RX:    RSSI=-105 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (917016) LORA_RX: ✅ 'ID:01,T:29.0,SEQ:168'[0m
+[0;32mI (917016) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (922196) LORA_RX: ✅ 'ID:01,T:28.7,SEQ:169'[0m
+[0;32mI (922196) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (927376) LORA_RX: ✅ 'ID:01,T:28.4,SEQ:170'[0m
+[0;32mI (927376) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (932556) LORA_RX: ✅ 'ID:01,T:28.1,SEQ:171'[0m
+[0;32mI (932556) LORA_RX:    RSSI=-104 dBm | SNR=-5.5 dB | 20 bytes[0m
+[0;32mI (932556) LORA_RX: 📊 OK=170 | Perdidos=1 | Éxito=99.4%[0m
+[0;32mI (937736) LORA_RX: ✅ 'ID:01,T:27.8,SEQ:172'[0m
+[0;32mI (937736) LORA_RX:    RSSI=-107 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (942916) LORA_RX: ✅ 'ID:01,T:27.5,SEQ:173'[0m
+[0;32mI (942916) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (948096) LORA_RX: ✅ 'ID:01,T:27.2,SEQ:174'[0m
+[0;32mI (948096) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (953276) LORA_RX: ✅ 'ID:01,T:26.9,SEQ:175'[0m
+[0;32mI (953276) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (958456) LORA_RX: ✅ 'ID:01,T:26.6,SEQ:176'[0m
+[0;32mI (958456) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (963636) LORA_RX: ✅ 'ID:01,T:26.3,SEQ:177'[0m
+[0;32mI (963636) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (968816) LORA_RX: ✅ 'ID:01,T:26.0,SEQ:178'[0m
+[0;32mI (968816) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (973996) LORA_RX: ✅ 'ID:01,T:25.7,SEQ:179'[0m
+[0;32mI (973996) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (979176) LORA_RX: ✅ 'ID:01,T:25.4,SEQ:180'[0m
+[0;32mI (979176) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (984356) LORA_RX: ✅ 'ID:01,T:25.1,SEQ:181'[0m
+[0;32mI (984356) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (984356) LORA_RX: 📊 OK=180 | Perdidos=1 | Éxito=99.4%[0m
+[0;32mI (989536) LORA_RX: ✅ 'ID:01,T:24.8,SEQ:182'[0m
+[0;32mI (989536) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (994716) LORA_RX: ✅ 'ID:01,T:24.5,SEQ:183'[0m
+[0;32mI (994716) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (999896) LORA_RX: ✅ 'ID:01,T:24.2,SEQ:184'[0m
+[0;32mI (999896) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (1005076) LORA_RX: ✅ 'ID:01,T:23.9,SEQ:185'[0m
+[0;32mI (1005076) LORA_RX:    RSSI=-107 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1010256) LORA_RX: ✅ 'ID:01,T:23.6,SEQ:186'[0m
+[0;32mI (1010256) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1015436) LORA_RX: ✅ 'ID:01,T:23.3,SEQ:187'[0m
+[0;32mI (1015436) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (1020616) LORA_RX: ✅ 'ID:01,T:23.0,SEQ:188'[0m
+[0;32mI (1020616) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (1025796) LORA_RX: ✅ 'ID:01,T:22.7,SEQ:189'[0m
+[0;32mI (1025796) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1030976) LORA_RX: ✅ 'ID:01,T:22.4,SEQ:190'[0m
+[0;32mI (1030976) LORA_RX:    RSSI=-105 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (1036156) LORA_RX: ✅ 'ID:01,T:22.1,SEQ:191'[0m
+[0;32mI (1036156) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1036156) LORA_RX: 📊 OK=190 | Perdidos=1 | Éxito=99.5%[0m
+[0;32mI (1041336) LORA_RX: ✅ 'ID:01,T:21.8,SEQ:192'[0m
+[0;32mI (1041336) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1046516) LORA_RX: ✅ 'ID:01,T:21.5,SEQ:193'[0m
+[0;32mI (1046516) LORA_RX:    RSSI=-106 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (1051696) LORA_RX: ✅ 'ID:01,T:21.2,SEQ:194'[0m
+[0;32mI (1051696) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1056876) LORA_RX: ✅ 'ID:01,T:20.9,SEQ:195'[0m
+[0;32mI (1056876) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1062056) LORA_RX: ✅ 'ID:01,T:20.6,SEQ:196'[0m
+[0;32mI (1062056) LORA_RX:    RSSI=-107 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1067236) LORA_RX: ✅ 'ID:01,T:20.3,SEQ:197'[0m
+[0;32mI (1067236) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1072416) LORA_RX: ✅ 'ID:01,T:20.0,SEQ:198'[0m
+[0;32mI (1072416) LORA_RX:    RSSI=-108 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1077596) LORA_RX: ✅ 'ID:01,T:19.7,SEQ:199'[0m
+[0;32mI (1077606) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1082786) LORA_RX: ✅ 'ID:01,T:19.4,SEQ:200'[0m
+[0;32mI (1082786) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1087966) LORA_RX: ✅ 'ID:01,T:19.1,SEQ:201'[0m
+[0;32mI (1087966) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (1087966) LORA_RX: 📊 OK=200 | Perdidos=1 | Éxito=99.5%[0m
+[0;32mI (1093146) LORA_RX: ✅ 'ID:01,T:18.8,SEQ:202'[0m
+[0;32mI (1093146) LORA_RX:    RSSI=-105 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1098326) LORA_RX: ✅ 'ID:01,T:18.5,SEQ:203'[0m
+[0;32mI (1098326) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (1103506) LORA_RX: ✅ 'ID:01,T:18.2,SEQ:204'[0m
+[0;32mI (1103506) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1108686) LORA_RX: ✅ 'ID:01,T:18.0,SEQ:205'[0m
+[0;32mI (1108686) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (1113866) LORA_RX: ✅ 'ID:01,T:18.3,SEQ:206'[0m
+[0;32mI (1113866) LORA_RX:    RSSI=-105 dBm | SNR=-5.8 dB | 20 bytes[0m
+[0;32mI (1119046) LORA_RX: ✅ 'ID:01,T:18.6,SEQ:207'[0m
+[0;32mI (1119046) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (1124226) LORA_RX: ✅ 'ID:01,T:18.9,SEQ:208'[0m
+[0;32mI (1124226) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1129406) LORA_RX: ✅ 'ID:01,T:19.2,SEQ:209'[0m
+[0;32mI (1129406) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1134586) LORA_RX: ✅ 'ID:01,T:19.5,SEQ:210'[0m
+[0;32mI (1134586) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1139766) LORA_RX: ✅ 'ID:01,T:19.8,SEQ:211'[0m
+[0;32mI (1139766) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1139766) LORA_RX: 📊 OK=210 | Perdidos=1 | Éxito=99.5%[0m
+[0;32mI (1144946) LORA_RX: ✅ 'ID:01,T:20.1,SEQ:212'[0m
+[0;32mI (1144946) LORA_RX:    RSSI=-106 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (1150126) LORA_RX: ✅ 'ID:01,T:20.4,SEQ:213'[0m
+[0;32mI (1150126) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1155306) LORA_RX: ✅ 'ID:01,T:20.7,SEQ:214'[0m
+[0;32mI (1155306) LORA_RX:    RSSI=-107 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1160486) LORA_RX: ✅ 'ID:01,T:21.0,SEQ:215'[0m
+[0;32mI (1160486) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1165666) LORA_RX: ✅ 'ID:01,T:21.3,SEQ:216'[0m
+[0;32mI (1165666) LORA_RX:    RSSI=-106 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1170846) LORA_RX: ✅ 'ID:01,T:21.6,SEQ:217'[0m
+[0;32mI (1170846) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (1176026) LORA_RX: ✅ 'ID:01,T:21.9,SEQ:218'[0m
+[0;32mI (1176026) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (1181206) LORA_RX: ✅ 'ID:01,T:22.2,SEQ:219'[0m
+[0;32mI (1181206) LORA_RX:    RSSI=-109 dBm | SNR=-9.2 dB | 20 bytes[0m
+[0;32mI (1186386) LORA_RX: ✅ 'ID:01,T:22.5,SEQ:220'[0m
+[0;32mI (1186386) LORA_RX:    RSSI=-107 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1191566) LORA_RX: ✅ 'ID:01,T:22.8,SEQ:221'[0m
+[0;32mI (1191566) LORA_RX:    RSSI=-106 dBm | SNR=-7.0 dB | 20 bytes[0m
+[0;32mI (1191566) LORA_RX: 📊 OK=220 | Perdidos=1 | Éxito=99.5%[0m
+[0;32mI (1196746) LORA_RX: ✅ 'ID:01,T:23.1,SEQ:222'[0m
+[0;32mI (1196746) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1201926) LORA_RX: ✅ 'ID:01,T:23.4,SEQ:223'[0m
+[0;32mI (1201926) LORA_RX:    RSSI=-107 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (1207106) LORA_RX: ✅ 'ID:01,T:23.7,SEQ:224'[0m
+[0;32mI (1207106) LORA_RX:    RSSI=-105 dBm | SNR=-7.8 dB | 20 bytes[0m
+[0;32mI (1212286) LORA_RX: ✅ 'ID:01,T:24.0,SEQ:225'[0m
+[0;32mI (1212286) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (1217466) LORA_RX: ✅ 'ID:01,T:24.3,SEQ:226'[0m
+[0;32mI (1217466) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (1222646) LORA_RX: ✅ 'ID:01,T:24.6,SEQ:227'[0m
+[0;32mI (1222646) LORA_RX:    RSSI=-107 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (1227826) LORA_RX: ✅ 'ID:01,T:24.9,SEQ:228'[0m
+[0;32mI (1227826) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1233006) LORA_RX: ✅ 'ID:01,T:25.2,SEQ:229'[0m
+[0;32mI (1233006) LORA_RX:    RSSI=-107 dBm | SNR=-7.2 dB | 20 bytes[0m
+[0;32mI (1238186) LORA_RX: ✅ 'ID:01,T:25.5,SEQ:230'[0m
+[0;32mI (1238186) LORA_RX:    RSSI=-107 dBm | SNR=-6.8 dB | 20 bytes[0m
+[0;32mI (1243366) LORA_RX: ✅ 'ID:01,T:25.8,SEQ:231'[0m
+[0;32mI (1243366) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (1243366) LORA_RX: 📊 OK=230 | Perdidos=1 | Éxito=99.6%[0m
+[0;32mI (1248546) LORA_RX: ✅ 'ID:01,T:26.1,SEQ:232'[0m
+[0;32mI (1248546) LORA_RX:    RSSI=-105 dBm | SNR=-7.5 dB | 20 bytes[0m
+[0;32mI (1253726) LORA_RX: ✅ 'ID:01,T:26.4,SEQ:233'[0m
+[0;32mI (1253726) LORA_RX:    RSSI=-105 dBm | SNR=-4.8 dB | 20 bytes[0m
+[0;32mI (1258906) LORA_RX: ✅ 'ID:01,T:26.7,SEQ:234'[0m
+[0;32mI (1258906) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (1264086) LORA_RX: ✅ 'ID:01,T:27.0,SEQ:235'[0m
+[0;32mI (1264086) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (1269266) LORA_RX: ✅ 'ID:01,T:27.3,SEQ:236'[0m
+[0;32mI (1269266) LORA_RX:    RSSI=-111 dBm | SNR=-9.2 dB | 20 bytes[0m
+[0;32mI (1274446) LORA_RX: ✅ 'ID:01,T:27.6,SEQ:237'[0m
+[0;32mI (1274446) LORA_RX:    RSSI=-111 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (1279626) LORA_RX: ✅ 'ID:01,T:27.9,SEQ:238'[0m
+[0;32mI (1279626) LORA_RX:    RSSI=-110 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (1284806) LORA_RX: ✅ 'ID:01,T:28.2,SEQ:239'[0m
+[0;32mI (1284806) LORA_RX:    RSSI=-112 dBm | SNR=-13.5 dB | 20 bytes[0m
+[0;32mI (1289986) LORA_RX: ✅ 'ID:01,T:28.5,SEQ:240'[0m
+[0;32mI (1289986) LORA_RX:    RSSI=-112 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (1295166) LORA_RX: ✅ 'ID:01,T:28.8,SEQ:241'[0m
+[0;32mI (1295166) LORA_RX:    RSSI=-109 dBm | SNR=-9.0 dB | 20 bytes[0m
+[0;32mI (1295166) LORA_RX: 📊 OK=240 | Perdidos=1 | Éxito=99.6%[0m
+[0;32mI (1300346) LORA_RX: ✅ 'ID:01,T:29.1,SEQ:242'[0m
+[0;32mI (1300346) LORA_RX:    RSSI=-108 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (1305526) LORA_RX: ✅ 'ID:01,T:29.4,SEQ:243'[0m
+[0;32mI (1305526) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (1310706) LORA_RX: ✅ 'ID:01,T:29.7,SEQ:244'[0m
+[0;32mI (1310706) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (1315886) LORA_RX: ✅ 'ID:01,T:30.0,SEQ:245'[0m
+[0;32mI (1315886) LORA_RX:    RSSI=-108 dBm | SNR=-9.5 dB | 20 bytes[0m
+[0;32mI (1321066) LORA_RX: ✅ 'ID:01,T:30.3,SEQ:246'[0m
+[0;32mI (1321066) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (1326246) LORA_RX: ✅ 'ID:01,T:30.6,SEQ:247'[0m
+[0;32mI (1326246) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (1331426) LORA_RX: ✅ 'ID:01,T:30.9,SEQ:248'[0m
+[0;32mI (1331426) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 20 bytes[0m
+[0;32mI (1336606) LORA_RX: ✅ 'ID:01,T:31.2,SEQ:249'[0m
+[0;32mI (1336606) LORA_RX:    RSSI=-112 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (1341786) LORA_RX: ✅ 'ID:01,T:31.5,SEQ:250'[0m
+[0;32mI (1341786) LORA_RX:    RSSI=-113 dBm | SNR=-12.2 dB | 20 bytes[0m
+[0;32mI (1346966) LORA_RX: ✅ 'ID:01,T:31.8,SEQ:251'[0m
+[0;32mI (1346966) LORA_RX:    RSSI=-111 dBm | SNR=-12.5 dB | 20 bytes[0m
+[0;32mI (1346966) LORA_RX: 📊 OK=250 | Perdidos=1 | Éxito=99.6%[0m
+[0;32mI (1352146) LORA_RX: ✅ 'ID:01,T:32.1,SEQ:252'[0m
+[0;32mI (1352146) LORA_RX:    RSSI=-111 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (1357326) LORA_RX: ✅ 'ID:01,T:32.4,SEQ:253'[0m
+[0;32mI (1357326) LORA_RX:    RSSI=-112 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (1362506) LORA_RX: ✅ 'ID:01,T:32.7,SEQ:254'[0m
+[0;32mI (1362506) LORA_RX:    RSSI=-112 dBm | SNR=-13.2 dB | 20 bytes[0m
+[0;32mI (1367686) LORA_RX: ✅ 'ID:01,T:33.0,SEQ:255'[0m
+[0;32mI (1367686) LORA_RX:    RSSI=-112 dBm | SNR=-13.5 dB | 20 bytes[0m
+[0;32mI (1372866) LORA_RX: ✅ 'ID:01,T:33.3,SEQ:0'[0m
+[0;32mI (1372866) LORA_RX:    RSSI=-109 dBm | SNR=-11.8 dB | 18 bytes[0m
+[0;33mW (1378046) SX1278: CRC error — descartado[0m
+[0;33mW (1393586) SX1278: CRC error — descartado[0m
+[0;33mW (1398766) SX1278: CRC error — descartado[0m
+[0;33mW (1403946) SX1278: CRC error — descartado[0m
+[0;33mW (1409126) SX1278: CRC error — descartado[0m
+[0;33mW (1414306) SX1278: CRC error — descartado[0m
+[0;33mW (1419486) SX1278: CRC error — descartado[0m
+[0;33mW (1424666) SX1278: CRC error — descartado[0m
+[0;33mW (1429856) LORA_RX: ⚠️  10 perdido(s) | SEQ 0 → 11[0m
+[0;32mI (1429856) LORA_RX: ✅ 'ID:01,T:33.5,SEQ:11'[0m
+[0;32mI (1429856) LORA_RX:    RSSI=-115 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;33mW (1440216) LORA_RX: ⚠️  1 perdido(s) | SEQ 11 → 13[0m
+[0;32mI (1440216) LORA_RX: ✅ 'ID:01,T:32.9,SEQ:13'[0m
+[0;32mI (1440216) LORA_RX:    RSSI=-111 dBm | SNR=-13.8 dB | 19 bytes[0m
+[0;32mI (1445396) LORA_RX: ✅ 'ID:01,T:32.6,SEQ:14'[0m
+[0;32mI (1445396) LORA_RX:    RSSI=-111 dBm | SNR=-11.5 dB | 19 bytes[0m
+[0;32mI (1450576) LORA_RX: ✅ 'ID:01,T:32.3,SEQ:15'[0m
+[0;32mI (1450576) LORA_RX:    RSSI=-113 dBm | SNR=-13.5 dB | 19 bytes[0m
+[0;32mI (1455756) LORA_RX: ✅ 'ID:01,T:32.0,SEQ:16'[0m
+[0;32mI (1455756) LORA_RX:    RSSI=-114 dBm | SNR=-14.0 dB | 19 bytes[0m
+[0;32mI (1455756) LORA_RX: 📊 OK=260 | Perdidos=12 | Éxito=95.6%[0m
+[0;32mI (1460936) LORA_RX: ✅ 'ID:01,T:31.7,SEQ:17'[0m
+[0;32mI (1460936) LORA_RX:    RSSI=-113 dBm | SNR=-12.0 dB | 19 bytes[0m
+[0;32mI (1466116) LORA_RX: ✅ 'ID:01,T:31.4,SEQ:18'[0m
+[0;32mI (1466116) LORA_RX:    RSSI=-110 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (1471296) LORA_RX: ✅ 'ID:01,T:31.1,SEQ:19'[0m
+[0;32mI (1471296) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;32mI (1476476) LORA_RX: ✅ 'ID:01,T:30.8,SEQ:20'[0m
+[0;32mI (1476476) LORA_RX:    RSSI=-112 dBm | SNR=-13.0 dB | 19 bytes[0m
+[0;32mI (1481656) LORA_RX: ✅ 'ID:01,T:30.5,SEQ:21'[0m
+[0;32mI (1481656) LORA_RX:    RSSI=-111 dBm | SNR=-11.5 dB | 19 bytes[0m
+[0;32mI (1486836) LORA_RX: ✅ 'ID:01,T:30.2,SEQ:22'[0m
+[0;32mI (1486836) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;32mI (1492016) LORA_RX: ✅ 'ID:01,T:29.9,SEQ:23'[0m
+[0;32mI (1492016) LORA_RX:    RSSI=-109 dBm | SNR=-11.0 dB | 19 bytes[0m
+[0;32mI (1497196) LORA_RX: ✅ 'ID:01,T:29.6,SEQ:24'[0m
+[0;32mI (1497196) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1502376) LORA_RX: ✅ 'ID:01,T:29.3,SEQ:25'[0m
+[0;32mI (1502376) LORA_RX:    RSSI=-110 dBm | SNR=-10.5 dB | 19 bytes[0m
+[0;32mI (1507556) LORA_RX: ✅ 'ID:01,T:29.0,SEQ:26'[0m
+[0;32mI (1507556) LORA_RX:    RSSI=-110 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (1507556) LORA_RX: 📊 OK=270 | Perdidos=12 | Éxito=95.7%[0m
+[0;32mI (1512736) LORA_RX: ✅ 'ID:01,T:28.7,SEQ:27'[0m
+[0;32mI (1512736) LORA_RX:    RSSI=-109 dBm | SNR=-9.2 dB | 19 bytes[0m
+[0;32mI (1517916) LORA_RX: ✅ 'ID:01,T:28.4,SEQ:28'[0m
+[0;32mI (1517916) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1523096) LORA_RX: ✅ 'ID:01,T:28.1,SEQ:29'[0m
+[0;32mI (1523096) LORA_RX:    RSSI=-109 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;32mI (1528276) LORA_RX: ✅ 'ID:01,T:27.8,SEQ:30'[0m
+[0;32mI (1528276) LORA_RX:    RSSI=-108 dBm | SNR=-9.8 dB | 19 bytes[0m
+[0;32mI (1533456) LORA_RX: ✅ 'ID:01,T:27.5,SEQ:31'[0m
+[0;32mI (1533456) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1538636) LORA_RX: ✅ 'ID:01,T:27.2,SEQ:32'[0m
+[0;32mI (1538636) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1543816) LORA_RX: ✅ 'ID:01,T:26.9,SEQ:33'[0m
+[0;32mI (1543816) LORA_RX:    RSSI=-108 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1548996) LORA_RX: ✅ 'ID:01,T:26.6,SEQ:34'[0m
+[0;32mI (1548996) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 19 bytes[0m
+[0;32mI (1554176) LORA_RX: ✅ 'ID:01,T:26.3,SEQ:35'[0m
+[0;32mI (1554176) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 19 bytes[0m
+[0;32mI (1559356) LORA_RX: ✅ 'ID:01,T:26.0,SEQ:36'[0m
+[0;32mI (1559356) LORA_RX:    RSSI=-110 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1559356) LORA_RX: 📊 OK=280 | Perdidos=12 | Éxito=95.9%[0m
+[0;32mI (1564536) LORA_RX: ✅ 'ID:01,T:25.7,SEQ:37'[0m
+[0;32mI (1564536) LORA_RX:    RSSI=-108 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1569716) LORA_RX: ✅ 'ID:01,T:25.4,SEQ:38'[0m
+[0;32mI (1569716) LORA_RX:    RSSI=-110 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (1574896) LORA_RX: ✅ 'ID:01,T:25.1,SEQ:39'[0m
+[0;32mI (1574896) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1580076) LORA_RX: ✅ 'ID:01,T:24.8,SEQ:40'[0m
+[0;32mI (1580076) LORA_RX:    RSSI=-108 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1585256) LORA_RX: ✅ 'ID:01,T:24.5,SEQ:41'[0m
+[0;32mI (1585256) LORA_RX:    RSSI=-109 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;32mI (1590436) LORA_RX: ✅ 'ID:01,T:24.2,SEQ:42'[0m
+[0;32mI (1590436) LORA_RX:    RSSI=-108 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1595616) LORA_RX: ✅ 'ID:01,T:23.9,SEQ:43'[0m
+[0;32mI (1595616) LORA_RX:    RSSI=-108 dBm | SNR=-10.5 dB | 19 bytes[0m
+[0;32mI (1600796) LORA_RX: ✅ 'ID:01,T:23.6,SEQ:44'[0m
+[0;32mI (1600796) LORA_RX:    RSSI=-108 dBm | SNR=-10.5 dB | 19 bytes[0m
+[0;32mI (1605976) LORA_RX: ✅ 'ID:01,T:23.3,SEQ:45'[0m
+[0;32mI (1605976) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;32mI (1611156) LORA_RX: ✅ 'ID:01,T:23.0,SEQ:46'[0m
+[0;32mI (1611156) LORA_RX:    RSSI=-109 dBm | SNR=-9.2 dB | 19 bytes[0m
+[0;32mI (1611156) LORA_RX: 📊 OK=290 | Perdidos=12 | Éxito=96.0%[0m
+[0;32mI (1616336) LORA_RX: ✅ 'ID:01,T:22.7,SEQ:47'[0m
+[0;32mI (1616336) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 19 bytes[0m
+[0;32mI (1621516) LORA_RX: ✅ 'ID:01,T:22.4,SEQ:48'[0m
+[0;32mI (1621516) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1626696) LORA_RX: ✅ 'ID:01,T:22.1,SEQ:49'[0m
+[0;32mI (1626696) LORA_RX:    RSSI=-108 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1631876) LORA_RX: ✅ 'ID:01,T:21.8,SEQ:50'[0m
+[0;32mI (1631876) LORA_RX:    RSSI=-109 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (1637056) LORA_RX: ✅ 'ID:01,T:21.5,SEQ:51'[0m
+[0;32mI (1637056) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 19 bytes[0m
+[0;32mI (1642236) LORA_RX: ✅ 'ID:01,T:21.2,SEQ:52'[0m
+[0;32mI (1642236) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1647416) LORA_RX: ✅ 'ID:01,T:20.9,SEQ:53'[0m
+[0;32mI (1647416) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1652596) LORA_RX: ✅ 'ID:01,T:20.6,SEQ:54'[0m
+[0;32mI (1652596) LORA_RX:    RSSI=-108 dBm | SNR=-10.5 dB | 19 bytes[0m
+[0;32mI (1657776) LORA_RX: ✅ 'ID:01,T:20.3,SEQ:55'[0m
+[0;32mI (1657776) LORA_RX:    RSSI=-108 dBm | SNR=-10.5 dB | 19 bytes[0m
+[0;32mI (1662956) LORA_RX: ✅ 'ID:01,T:20.0,SEQ:56'[0m
+[0;32mI (1662956) LORA_RX:    RSSI=-108 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1662956) LORA_RX: 📊 OK=300 | Perdidos=12 | Éxito=96.2%[0m
+[0;32mI (1668136) LORA_RX: ✅ 'ID:01,T:19.7,SEQ:57'[0m
+[0;32mI (1668136) LORA_RX:    RSSI=-109 dBm | SNR=-10.0 dB | 19 bytes[0m
+[0;32mI (1673316) LORA_RX: ✅ 'ID:01,T:19.4,SEQ:58'[0m
+[0;32mI (1673316) LORA_RX:    RSSI=-113 dBm | SNR=-12.2 dB | 19 bytes[0m
+[0;32mI (1678496) LORA_RX: ✅ 'ID:01,T:19.1,SEQ:59'[0m
+[0;32mI (1678496) LORA_RX:    RSSI=-113 dBm | SNR=-13.0 dB | 19 bytes[0m
+[0;32mI (1683676) LORA_RX: ✅ 'ID:01,T:18.8,SEQ:60'[0m
+[0;32mI (1683676) LORA_RX:    RSSI=-106 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (1688856) LORA_RX: ✅ 'ID:01,T:18.5,SEQ:61'[0m
+[0;32mI (1688856) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 19 bytes[0m
+[0;32mI (1694036) LORA_RX: ✅ 'ID:01,T:18.2,SEQ:62'[0m
+[0;32mI (1694036) LORA_RX:    RSSI=-107 dBm | SNR=-7.0 dB | 19 bytes[0m
+[0;32mI (1699216) LORA_RX: ✅ 'ID:01,T:18.0,SEQ:63'[0m
+[0;32mI (1699226) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 19 bytes[0m
+[0;32mI (1704406) LORA_RX: ✅ 'ID:01,T:18.3,SEQ:64'[0m
+[0;32mI (1704406) LORA_RX:    RSSI=-105 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (1709586) LORA_RX: ✅ 'ID:01,T:18.6,SEQ:65'[0m
+[0;32mI (1709586) LORA_RX:    RSSI=-106 dBm | SNR=-8.8 dB | 19 bytes[0m
+[0;32mI (1714766) LORA_RX: ✅ 'ID:01,T:18.9,SEQ:66'[0m
+[0;32mI (1714766) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 19 bytes[0m
+[0;32mI (1714766) LORA_RX: 📊 OK=310 | Perdidos=12 | Éxito=96.3%[0m
+[0;32mI (1719946) LORA_RX: ✅ 'ID:01,T:19.2,SEQ:67'[0m
+[0;32mI (1719946) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 19 bytes[0m
+[0;32mI (1725126) LORA_RX: ✅ 'ID:01,T:19.5,SEQ:68'[0m
+[0;32mI (1725126) LORA_RX:    RSSI=-107 dBm | SNR=-8.2 dB | 19 bytes[0m
+[0;32mI (1730306) LORA_RX: ✅ 'ID:01,T:19.8,SEQ:69'[0m
+[0;32mI (1730306) LORA_RX:    RSSI=-106 dBm | SNR=-8.2 dB | 19 bytes[0m
+[0;32mI (1735486) LORA_RX: ✅ 'ID:01,T:20.1,SEQ:70'[0m
+[0;32mI (1735486) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 19 bytes[0m
+[0;32mI (1740666) LORA_RX: ✅ 'ID:01,T:20.4,SEQ:71'[0m
+[0;32mI (1740666) LORA_RX:    RSSI=-107 dBm | SNR=-8.8 dB | 19 bytes[0m
+[0;32mI (1745846) LORA_RX: ✅ 'ID:01,T:20.7,SEQ:72'[0m
+[0;32mI (1745846) LORA_RX:    RSSI=-106 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (1751026) LORA_RX: ✅ 'ID:01,T:21.0,SEQ:73'[0m
+[0;32mI (1751026) LORA_RX:    RSSI=-105 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (1756206) LORA_RX: ✅ 'ID:01,T:21.3,SEQ:74'[0m
+[0;32mI (1756206) LORA_RX:    RSSI=-108 dBm | SNR=-7.5 dB | 19 bytes[0m
+[0;32mI (1761386) LORA_RX: ✅ 'ID:01,T:21.6,SEQ:75'[0m
+[0;32mI (1761386) LORA_RX:    RSSI=-107 dBm | SNR=-8.8 dB | 19 bytes[0m
+[0;32mI (1766566) LORA_RX: ✅ 'ID:01,T:21.9,SEQ:76'[0m
+[0;32mI (1766566) LORA_RX:    RSSI=-114 dBm | SNR=-12.2 dB | 19 bytes[0m
+[0;32mI (1766566) LORA_RX: 📊 OK=320 | Perdidos=12 | Éxito=96.4%[0m
+[0;33mW (1776926) SX1278: CRC error — descartado[0m
+[0;33mW (1782106) LORA_RX: ⚠️  2 perdido(s) | SEQ 76 → 79[0m
+[0;32mI (1782106) LORA_RX: ✅ 'ID:01,T:22.8,SEQ:79'[0m
+[0;32mI (1782106) LORA_RX:    RSSI=-112 dBm | SNR=-13.2 dB | 19 bytes[0m
+[0;32mI (1787286) LORA_RX: ✅ 'ID:01,T:23.1,SEQ:80'[0m
+[0;32mI (1787286) LORA_RX:    RSSI=-111 dBm | SNR=-12.0 dB | 19 bytes[0m
+[0;32mI (1792466) LORA_RX: ✅ 'ID:01,T:23.4,SEQ:81'[0m
+[0;32mI (1792466) LORA_RX:    RSSI=-112 dBm | SNR=-11.0 dB | 19 bytes[0m
+[0;33mW (1797646) SX1278: CRC error — descartado[0m
+[0;33mW (1802826) LORA_RX: ⚠️  1 perdido(s) | SEQ 81 → 83[0m
+[0;32mI (1802826) LORA_RX: ✅ 'ID:01,T:24.0,SEQ:83'[0m
+[0;32mI (1802826) LORA_RX:    RSSI=-113 dBm | SNR=-14.0 dB | 19 bytes[0m
+[0;32mI (1808006) LORA_RX: ✅ 'ID:01,T:24.3,SEQ:84'[0m
+[0;32mI (1808006) LORA_RX:    RSSI=-112 dBm | SNR=-13.5 dB | 19 bytes[0m
+[0;33mW (1818366) LORA_RX: ⚠️  1 perdido(s) | SEQ 84 → 86[0m
+[0;32mI (1818366) LORA_RX: ✅ 'ID:01,T:24.9,SEQ:86'[0m
+[0;32mI (1818366) LORA_RX:    RSSI=-113 dBm | SNR=-12.5 dB | 19 bytes[0m
+[0;32mI (1823546) LORA_RX: ✅ 'ID:01,T:25.2,SEQ:87'[0m
+[0;32mI (1823546) LORA_RX:    RSSI=-113 dBm | SNR=-12.2 dB | 19 bytes[0m
+[0;32mI (1828726) LORA_RX: ✅ 'ID:01,T:25.5,SEQ:88'[0m
+[0;32mI (1828726) LORA_RX:    RSSI=-111 dBm | SNR=-12.8 dB | 19 bytes[0m
+[0;32mI (1833906) LORA_RX: ✅ 'ID:01,T:25.8,SEQ:89'[0m
+[0;32mI (1833906) LORA_RX:    RSSI=-112 dBm | SNR=-13.2 dB | 19 bytes[0m
+[0;33mW (1839086) SX1278: CRC error — descartado[0m
+[0;33mW (1844266) LORA_RX: ⚠️  1 perdido(s) | SEQ 89 → 91[0m
+[0;32mI (1844266) LORA_RX: ✅ 'ID:01,T:26.4,SEQ:91'[0m
+[0;32mI (1844266) LORA_RX:    RSSI=-112 dBm | SNR=-13.0 dB | 19 bytes[0m
+[0;32mI (1844266) LORA_RX: 📊 OK=330 | Perdidos=17 | Éxito=95.1%[0m
+[0;32mI (1849446) LORA_RX: ✅ 'ID:01,T:26.7,SEQ:92'[0m
+[0;32mI (1849446) LORA_RX:    RSSI=-112 dBm | SNR=-13.2 dB | 19 bytes[0m
+[0;32mI (1854626) LORA_RX: ✅ 'ID:01,T:27.0,SEQ:93'[0m
+[0;32mI (1854626) LORA_RX:    RSSI=-105 dBm | SNR=-7.8 dB | 19 bytes[0m
+[0;32mI (1859806) LORA_RX: ✅ 'ID:01,T:27.3,SEQ:94'[0m
+[0;32mI (1859806) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 19 bytes[0m
+[0;32mI (1864986) LORA_RX: ✅ 'ID:01,T:27.6,SEQ:95'[0m
+[0;32mI (1864986) LORA_RX:    RSSI=-110 dBm | SNR=-10.8 dB | 19 bytes[0m
+[0;32mI (1870166) LORA_RX: ✅ 'ID:01,T:27.9,SEQ:96'[0m
+[0;32mI (1870166) LORA_RX:    RSSI=-111 dBm | SNR=-13.5 dB | 19 bytes[0m
+[0;32mI (1875346) LORA_RX: ✅ 'ID:01,T:28.2,SEQ:97'[0m
+[0;32mI (1875346) LORA_RX:    RSSI=-111 dBm | SNR=-12.2 dB | 19 bytes[0m
+[0;32mI (1880526) LORA_RX: ✅ 'ID:01,T:28.5,SEQ:98'[0m
+[0;32mI (1880526) LORA_RX:    RSSI=-111 dBm | SNR=-12.0 dB | 19 bytes[0m
+[0;32mI (1885706) LORA_RX: ✅ 'ID:01,T:28.8,SEQ:99'[0m
+[0;32mI (1885706) LORA_RX:    RSSI=-113 dBm | SNR=-14.8 dB | 19 bytes[0m
+[0;32mI (1890886) LORA_RX: ✅ 'ID:01,T:29.1,SEQ:100'[0m
+[0;32mI (1890886) LORA_RX:    RSSI=-111 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (1896066) LORA_RX: ✅ 'ID:01,T:29.4,SEQ:101'[0m
+[0;32mI (1896066) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (1896066) LORA_RX: 📊 OK=340 | Perdidos=17 | Éxito=95.2%[0m
+[0;33mW (1901246) SX1278: CRC error — descartado[0m
+[0;33mW (1906426) LORA_RX: ⚠️  1 perdido(s) | SEQ 101 → 103[0m
+[0;32mI (1906426) LORA_RX: ✅ 'ID:01,T:30.0,SEQ:103'[0m
+[0;32mI (1906426) LORA_RX:    RSSI=-110 dBm | SNR=-10.0 dB | 20 bytes[0m
+[0;32mI (1911606) LORA_RX: ✅ 'ID:01,T:30.3,SEQ:104'[0m
+[0;32mI (1911606) LORA_RX:    RSSI=-109 dBm | SNR=-10.0 dB | 20 bytes[0m
+[0;32mI (1916786) LORA_RX: ✅ 'ID:01,T:30.6,SEQ:105'[0m
+[0;32mI (1916786) LORA_RX:    RSSI=-108 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (1921966) LORA_RX: ✅ 'ID:01,T:30.9,SEQ:106'[0m
+[0;32mI (1921966) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;33mW (1937506) LORA_RX: ⚠️  2 perdido(s) | SEQ 106 → 109[0m
+[0;32mI (1937506) LORA_RX: ✅ 'ID:01,T:31.8,SEQ:109'[0m
+[0;32mI (1937506) LORA_RX:    RSSI=-113 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (1942686) LORA_RX: ✅ 'ID:01,T:32.1,SEQ:110'[0m
+[0;32mI (1942686) LORA_RX:    RSSI=-113 dBm | SNR=-12.0 dB | 20 bytes[0m
+[0;33mW (1968586) SX1278: CRC error — descartado[0m
+[0;33mW (1973766) SX1278: CRC error — descartado[0m
+[0;33mW (2004846) SX1278: CRC error — descartado[0m
+[0;33mW (2015216) LORA_RX: ⚠️  13 perdido(s) | SEQ 110 → 124[0m
+[0;32mI (2015216) LORA_RX: ✅ 'ID:01,T:33.8,SEQ:124'[0m
+[0;32mI (2015216) LORA_RX:    RSSI=-111 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (2020396) LORA_RX: ✅ 'ID:01,T:33.5,SEQ:125'[0m
+[0;32mI (2020396) LORA_RX:    RSSI=-110 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (2025576) LORA_RX: ✅ 'ID:01,T:33.2,SEQ:126'[0m
+[0;32mI (2025576) LORA_RX:    RSSI=-111 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (2030756) LORA_RX: ✅ 'ID:01,T:32.9,SEQ:127'[0m
+[0;32mI (2030756) LORA_RX:    RSSI=-110 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (2030756) LORA_RX: 📊 OK=350 | Perdidos=33 | Éxito=91.4%[0m
+[0;32mI (2035936) LORA_RX: ✅ 'ID:01,T:32.6,SEQ:128'[0m
+[0;32mI (2035936) LORA_RX:    RSSI=-111 dBm | SNR=-12.0 dB | 20 bytes[0m
+[0;32mI (2041116) LORA_RX: ✅ 'ID:01,T:32.3,SEQ:129'[0m
+[0;32mI (2041116) LORA_RX:    RSSI=-111 dBm | SNR=-12.0 dB | 20 bytes[0m
+[0;32mI (2046296) LORA_RX: ✅ 'ID:01,T:32.0,SEQ:130'[0m
+[0;32mI (2046296) LORA_RX:    RSSI=-112 dBm | SNR=-13.5 dB | 20 bytes[0m
+[0;32mI (2051476) LORA_RX: ✅ 'ID:01,T:31.7,SEQ:131'[0m
+[0;32mI (2051476) LORA_RX:    RSSI=-109 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (2056656) LORA_RX: ✅ 'ID:01,T:31.4,SEQ:132'[0m
+[0;32mI (2056656) LORA_RX:    RSSI=-111 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (2061836) LORA_RX: ✅ 'ID:01,T:31.1,SEQ:133'[0m
+[0;32mI (2061836) LORA_RX:    RSSI=-110 dBm | SNR=-11.8 dB | 20 bytes[0m
+[0;32mI (2067016) LORA_RX: ✅ 'ID:01,T:30.8,SEQ:134'[0m
+[0;32mI (2067016) LORA_RX:    RSSI=-112 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (2072196) LORA_RX: ✅ 'ID:01,T:30.5,SEQ:135'[0m
+[0;32mI (2072196) LORA_RX:    RSSI=-111 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (2077376) LORA_RX: ✅ 'ID:01,T:30.2,SEQ:136'[0m
+[0;32mI (2077376) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2082556) LORA_RX: ✅ 'ID:01,T:29.9,SEQ:137'[0m
+[0;32mI (2082556) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (2082556) LORA_RX: 📊 OK=360 | Perdidos=33 | Éxito=91.6%[0m
+[0;32mI (2087736) LORA_RX: ✅ 'ID:01,T:29.6,SEQ:138'[0m
+[0;32mI (2087736) LORA_RX:    RSSI=-110 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (2092916) LORA_RX: ✅ 'ID:01,T:29.3,SEQ:139'[0m
+[0;32mI (2092916) LORA_RX:    RSSI=-115 dBm | SNR=-14.8 dB | 20 bytes[0m
+[0;32mI (2098096) LORA_RX: ✅ 'ID:01,T:29.0,SEQ:140'[0m
+[0;32mI (2098096) LORA_RX:    RSSI=-111 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (2103276) LORA_RX: ✅ 'ID:01,T:28.7,SEQ:141'[0m
+[0;32mI (2103276) LORA_RX:    RSSI=-110 dBm | SNR=-10.8 dB | 20 bytes[0m
+[0;32mI (2108456) LORA_RX: ✅ 'ID:01,T:28.4,SEQ:142'[0m
+[0;32mI (2108456) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2113636) LORA_RX: ✅ 'ID:01,T:28.1,SEQ:143'[0m
+[0;32mI (2113636) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2118816) LORA_RX: ✅ 'ID:01,T:27.8,SEQ:144'[0m
+[0;32mI (2118816) LORA_RX:    RSSI=-111 dBm | SNR=-12.8 dB | 20 bytes[0m
+[0;32mI (2123996) LORA_RX: ✅ 'ID:01,T:27.5,SEQ:145'[0m
+[0;32mI (2123996) LORA_RX:    RSSI=-111 dBm | SNR=-10.0 dB | 20 bytes[0m
+[0;33mW (2134356) LORA_RX: ⚠️  1 perdido(s) | SEQ 145 → 147[0m
+[0;32mI (2134356) LORA_RX: ✅ 'ID:01,T:26.9,SEQ:147'[0m
+[0;32mI (2134356) LORA_RX:    RSSI=-113 dBm | SNR=-14.5 dB | 20 bytes[0m
+[0;32mI (2139536) LORA_RX: ✅ 'ID:01,T:26.6,SEQ:148'[0m
+[0;32mI (2139536) LORA_RX:    RSSI=-114 dBm | SNR=-13.0 dB | 20 bytes[0m
+[0;32mI (2139536) LORA_RX: 📊 OK=370 | Perdidos=34 | Éxito=91.6%[0m
+[0;33mW (2144716) SX1278: CRC error — descartado[0m
+[0;33mW (2149896) LORA_RX: ⚠️  1 perdido(s) | SEQ 148 → 150[0m
+[0;32mI (2149896) LORA_RX: ✅ 'ID:01,T:26.0,SEQ:150'[0m
+[0;32mI (2149896) LORA_RX:    RSSI=-114 dBm | SNR=-14.8 dB | 20 bytes[0m
+[0;33mW (2155076) SX1278: CRC error — descartado[0m
+[0;33mW (2160256) SX1278: CRC error — descartado[0m
+[0;33mW (2170616) LORA_RX: ⚠️  3 perdido(s) | SEQ 150 → 154[0m
+[0;32mI (2170616) LORA_RX: ✅ 'ID:01,T:24.8,SEQ:154'[0m
+[0;32mI (2170616) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (2175796) LORA_RX: ✅ 'ID:01,T:24.5,SEQ:155'[0m
+[0;32mI (2175796) LORA_RX:    RSSI=-111 dBm | SNR=-12.8 dB | 20 bytes[0m
+[0;32mI (2180976) LORA_RX: ✅ 'ID:01,T:24.2,SEQ:156'[0m
+[0;32mI (2180976) LORA_RX:    RSSI=-113 dBm | SNR=-12.5 dB | 20 bytes[0m
+[0;33mW (2186156) SX1278: CRC error — descartado[0m
+[0;33mW (2191336) SX1278: CRC error — descartado[0m
+[0;33mW (2196516) LORA_RX: ⚠️  2 perdido(s) | SEQ 156 → 159[0m
+[0;32mI (2196516) LORA_RX: ✅ 'ID:01,T:23.3,SEQ:159'[0m
+[0;32mI (2196516) LORA_RX:    RSSI=-114 dBm | SNR=-15.0 dB | 20 bytes[0m
+[0;32mI (2201696) LORA_RX: ✅ 'ID:01,T:23.0,SEQ:160'[0m
+[0;32mI (2201696) LORA_RX:    RSSI=-114 dBm | SNR=-14.2 dB | 20 bytes[0m
+[0;33mW (2212056) LORA_RX: ⚠️  1 perdido(s) | SEQ 160 → 162[0m
+[0;32mI (2212056) LORA_RX: ✅ 'ID:01,T:22.4,SEQ:162'[0m
+[0;32mI (2212056) LORA_RX:    RSSI=-113 dBm | SNR=-14.0 dB | 20 bytes[0m
+[0;32mI (2217236) LORA_RX: ✅ 'ID:01,T:22.1,SEQ:163'[0m
+[0;32mI (2217236) LORA_RX:    RSSI=-114 dBm | SNR=-14.0 dB | 20 bytes[0m
+[0;32mI (2222416) LORA_RX: ✅ 'ID:01,T:21.8,SEQ:164'[0m
+[0;32mI (2222416) LORA_RX:    RSSI=-115 dBm | SNR=-14.5 dB | 20 bytes[0m
+[0;33mW (2227596) SX1278: CRC error — descartado[0m
+[0;33mW (2232776) SX1278: CRC error — descartado[0m
+[0;33mW (2237956) LORA_RX: ⚠️  2 perdido(s) | SEQ 164 → 167[0m
+[0;32mI (2237956) LORA_RX: ✅ 'ID:01,T:20.9,SEQ:167'[0m
+[0;32mI (2237956) LORA_RX:    RSSI=-110 dBm | SNR=-11.5 dB | 20 bytes[0m
+[0;32mI (2237966) LORA_RX: 📊 OK=380 | Perdidos=43 | Éxito=89.8%[0m
+[0;32mI (2243136) LORA_RX: ✅ 'ID:01,T:20.6,SEQ:168'[0m
+[0;32mI (2243136) LORA_RX:    RSSI=-111 dBm | SNR=-12.5 dB | 20 bytes[0m
+[0;32mI (2248316) LORA_RX: ✅ 'ID:01,T:20.3,SEQ:169'[0m
+[0;32mI (2248316) LORA_RX:    RSSI=-112 dBm | SNR=-13.2 dB | 20 bytes[0m
+[0;32mI (2253496) LORA_RX: ✅ 'ID:01,T:20.0,SEQ:170'[0m
+[0;32mI (2253496) LORA_RX:    RSSI=-111 dBm | SNR=-12.5 dB | 20 bytes[0m
+[0;32mI (2258676) LORA_RX: ✅ 'ID:01,T:19.7,SEQ:171'[0m
+[0;32mI (2258676) LORA_RX:    RSSI=-111 dBm | SNR=-12.0 dB | 20 bytes[0m
+[0;32mI (2263856) LORA_RX: ✅ 'ID:01,T:19.4,SEQ:172'[0m
+[0;32mI (2263856) LORA_RX:    RSSI=-112 dBm | SNR=-13.0 dB | 20 bytes[0m
+[0;32mI (2269036) LORA_RX: ✅ 'ID:01,T:19.1,SEQ:173'[0m
+[0;32mI (2269036) LORA_RX:    RSSI=-112 dBm | SNR=-12.0 dB | 20 bytes[0m
+[0;32mI (2274216) LORA_RX: ✅ 'ID:01,T:18.8,SEQ:174'[0m
+[0;32mI (2274216) LORA_RX:    RSSI=-111 dBm | SNR=-12.8 dB | 20 bytes[0m
+[0;32mI (2279396) LORA_RX: ✅ 'ID:01,T:18.5,SEQ:175'[0m
+[0;32mI (2279396) LORA_RX:    RSSI=-111 dBm | SNR=-12.5 dB | 20 bytes[0m
+[0;33mW (2336376) SX1278: CRC error — descartado[0m
+[0;33mW (2346736) SX1278: CRC error — descartado[0m
+[0;33mW (2351916) SX1278: CRC error — descartado[0m
+[0;33mW (2357106) LORA_RX: ⚠️  14 perdido(s) | SEQ 175 → 190[0m
+[0;32mI (2357106) LORA_RX: ✅ 'ID:01,T:21.9,SEQ:190'[0m
+[0;32mI (2357106) LORA_RX:    RSSI=-112 dBm | SNR=-13.8 dB | 20 bytes[0m
+[0;32mI (2362286) LORA_RX: ✅ 'ID:01,T:22.2,SEQ:191'[0m
+[0;32mI (2362286) LORA_RX:    RSSI=-113 dBm | SNR=-12.8 dB | 20 bytes[0m
+[0;32mI (2362286) LORA_RX: 📊 OK=390 | Perdidos=57 | Éxito=87.2%[0m
+[0;33mW (2367466) SX1278: CRC error — descartado[0m
+[0;33mW (2372646) SX1278: CRC error — descartado[0m
+[0;33mW (2377826) SX1278: CRC error — descartado[0m
+[0;33mW (2383006) LORA_RX: ⚠️  3 perdido(s) | SEQ 191 → 195[0m
+[0;32mI (2383006) LORA_RX: ✅ 'ID:01,T:23.4,SEQ:195'[0m
+[0;32mI (2383006) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (2388186) LORA_RX: ✅ 'ID:01,T:23.7,SEQ:196'[0m
+[0;32mI (2388186) LORA_RX:    RSSI=-112 dBm | SNR=-13.8 dB | 20 bytes[0m
+[0;32mI (2393366) LORA_RX: ✅ 'ID:01,T:24.0,SEQ:197'[0m
+[0;32mI (2393366) LORA_RX:    RSSI=-115 dBm | SNR=-14.2 dB | 20 bytes[0m
+[0;32mI (2398546) LORA_RX: ✅ 'ID:01,T:24.3,SEQ:198'[0m
+[0;32mI (2398546) LORA_RX:    RSSI=-111 dBm | SNR=-13.8 dB | 20 bytes[0m
+[0;32mI (2403726) LORA_RX: ✅ 'ID:01,T:24.6,SEQ:199'[0m
+[0;32mI (2403726) LORA_RX:    RSSI=-114 dBm | SNR=-14.0 dB | 20 bytes[0m
+[0;33mW (2414086) LORA_RX: ⚠️  1 perdido(s) | SEQ 199 → 201[0m
+[0;32mI (2414086) LORA_RX: ✅ 'ID:01,T:25.2,SEQ:201'[0m
+[0;32mI (2414086) LORA_RX:    RSSI=-112 dBm | SNR=-12.0 dB | 20 bytes[0m
+[0;32mI (2419266) LORA_RX: ✅ 'ID:01,T:25.5,SEQ:202'[0m
+[0;32mI (2419266) LORA_RX:    RSSI=-114 dBm | SNR=-15.0 dB | 20 bytes[0m
+[0;33mW (2424446) SX1278: CRC error — descartado[0m
+[0;33mW (2429626) LORA_RX: ⚠️  1 perdido(s) | SEQ 202 → 204[0m
+[0;32mI (2429626) LORA_RX: ✅ 'ID:01,T:26.1,SEQ:204'[0m
+[0;32mI (2429626) LORA_RX:    RSSI=-113 dBm | SNR=-14.0 dB | 20 bytes[0m
+[0;33mW (2445166) SX1278: CRC error — descartado[0m
+[0;33mW (2450346) LORA_RX: ⚠️  3 perdido(s) | SEQ 204 → 208[0m
+[0;32mI (2450346) LORA_RX: ✅ 'ID:01,T:27.3,SEQ:208'[0m
+[0;32mI (2450346) LORA_RX:    RSSI=-112 dBm | SNR=-13.0 dB | 20 bytes[0m
+[0;32mI (2455526) LORA_RX: ✅ 'ID:01,T:27.6,SEQ:209'[0m
+[0;32mI (2455526) LORA_RX:    RSSI=-112 dBm | SNR=-13.5 dB | 20 bytes[0m
+[0;32mI (2455526) LORA_RX: 📊 OK=400 | Perdidos=65 | Éxito=86.0%[0m
+[0;32mI (2460706) LORA_RX: ✅ 'ID:01,T:27.9,SEQ:210'[0m
+[0;32mI (2460706) LORA_RX:    RSSI=-115 dBm | SNR=-15.0 dB | 20 bytes[0m
+[0;32mI (2465886) LORA_RX: ✅ 'ID:01,T:28.2,SEQ:211'[0m
+[0;32mI (2465886) LORA_RX:    RSSI=-116 dBm | SNR=-14.0 dB | 20 bytes[0m
+[0;33mW (2471066) SX1278: CRC error — descartado[0m
+[0;33mW (2476246) LORA_RX: ⚠️  1 perdido(s) | SEQ 211 → 213[0m
+[0;32mI (2476246) LORA_RX: ✅ 'ID:01,T:28.8,SEQ:213'[0m
+[0;32mI (2476246) LORA_RX:    RSSI=-114 dBm | SNR=-15.2 dB | 20 bytes[0m
+[0;33mW (2481426) SX1278: CRC error — descartado[0m
+[0;33mW (2486606) LORA_RX: ⚠️  1 perdido(s) | SEQ 213 → 215[0m
+[0;32mI (2486606) LORA_RX: ✅ 'ID:01,T:29.4,SEQ:215'[0m
+[0;32mI (2486606) LORA_RX:    RSSI=-111 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (2491786) LORA_RX: ✅ 'ID:01,T:29.7,SEQ:216'[0m
+[0;32mI (2491786) LORA_RX:    RSSI=-113 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (2496966) LORA_RX: ✅ 'ID:01,T:30.0,SEQ:217'[0m
+[0;32mI (2496966) LORA_RX:    RSSI=-111 dBm | SNR=-12.8 dB | 20 bytes[0m
+[0;32mI (2502146) LORA_RX: ✅ 'ID:01,T:30.3,SEQ:218'[0m
+[0;32mI (2502146) LORA_RX:    RSSI=-111 dBm | SNR=-13.0 dB | 20 bytes[0m
+[0;32mI (2507326) LORA_RX: ✅ 'ID:01,T:30.6,SEQ:219'[0m
+[0;32mI (2507326) LORA_RX:    RSSI=-110 dBm | SNR=-10.8 dB | 20 bytes[0m
+[0;32mI (2512506) LORA_RX: ✅ 'ID:01,T:30.9,SEQ:220'[0m
+[0;32mI (2512506) LORA_RX:    RSSI=-108 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (2517686) LORA_RX: ✅ 'ID:01,T:31.2,SEQ:221'[0m
+[0;32mI (2517686) LORA_RX:    RSSI=-106 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (2517686) LORA_RX: 📊 OK=410 | Perdidos=67 | Éxito=86.0%[0m
+[0;32mI (2522866) LORA_RX: ✅ 'ID:01,T:31.5,SEQ:222'[0m
+[0;32mI (2522866) LORA_RX:    RSSI=-108 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (2528046) LORA_RX: ✅ 'ID:01,T:31.8,SEQ:223'[0m
+[0;32mI (2528046) LORA_RX:    RSSI=-106 dBm | SNR=-6.0 dB | 20 bytes[0m
+[0;32mI (2533226) LORA_RX: ✅ 'ID:01,T:32.1,SEQ:224'[0m
+[0;32mI (2533226) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (2538406) LORA_RX: ✅ 'ID:01,T:32.4,SEQ:225'[0m
+[0;32mI (2538406) LORA_RX:    RSSI=-107 dBm | SNR=-9.0 dB | 20 bytes[0m
+[0;32mI (2543586) LORA_RX: ✅ 'ID:01,T:32.7,SEQ:226'[0m
+[0;32mI (2543586) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (2548766) LORA_RX: ✅ 'ID:01,T:33.0,SEQ:227'[0m
+[0;32mI (2548766) LORA_RX:    RSSI=-108 dBm | SNR=-8.2 dB | 20 bytes[0m
+[0;32mI (2553946) LORA_RX: ✅ 'ID:01,T:33.3,SEQ:228'[0m
+[0;32mI (2553946) LORA_RX:    RSSI=-107 dBm | SNR=-8.0 dB | 20 bytes[0m
+[0;32mI (2559126) LORA_RX: ✅ 'ID:01,T:33.6,SEQ:229'[0m
+[0;32mI (2559126) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (2564306) LORA_RX: ✅ 'ID:01,T:33.9,SEQ:230'[0m
+[0;32mI (2564306) LORA_RX:    RSSI=-106 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (2569486) LORA_RX: ✅ 'ID:01,T:34.2,SEQ:231'[0m
+[0;32mI (2569486) LORA_RX:    RSSI=-109 dBm | SNR=-9.8 dB | 20 bytes[0m
+[0;32mI (2569486) LORA_RX: 📊 OK=420 | Perdidos=67 | Éxito=86.2%[0m
+[0;32mI (2574666) LORA_RX: ✅ 'ID:01,T:34.5,SEQ:232'[0m
+[0;32mI (2574666) LORA_RX:    RSSI=-109 dBm | SNR=-10.0 dB | 20 bytes[0m
+[0;32mI (2579846) LORA_RX: ✅ 'ID:01,T:34.8,SEQ:233'[0m
+[0;32mI (2579846) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 20 bytes[0m
+[0;32mI (2585026) LORA_RX: ✅ 'ID:01,T:35.0,SEQ:234'[0m
+[0;32mI (2585026) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2590206) LORA_RX: ✅ 'ID:01,T:34.7,SEQ:235'[0m
+[0;32mI (2590206) LORA_RX:    RSSI=-108 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2595386) LORA_RX: ✅ 'ID:01,T:34.4,SEQ:236'[0m
+[0;32mI (2595386) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (2600566) LORA_RX: ✅ 'ID:01,T:34.1,SEQ:237'[0m
+[0;32mI (2600566) LORA_RX:    RSSI=-107 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (2605746) LORA_RX: ✅ 'ID:01,T:33.8,SEQ:238'[0m
+[0;32mI (2605746) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 20 bytes[0m
+[0;32mI (2610926) LORA_RX: ✅ 'ID:01,T:33.5,SEQ:239'[0m
+[0;32mI (2610936) LORA_RX:    RSSI=-109 dBm | SNR=-8.8 dB | 20 bytes[0m
+[0;32mI (2616116) LORA_RX: ✅ 'ID:01,T:33.2,SEQ:240'[0m
+[0;32mI (2616116) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2621296) LORA_RX: ✅ 'ID:01,T:32.9,SEQ:241'[0m
+[0;32mI (2621296) LORA_RX:    RSSI=-109 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (2621296) LORA_RX: 📊 OK=430 | Perdidos=67 | Éxito=86.5%[0m
+[0;32mI (2626476) LORA_RX: ✅ 'ID:01,T:32.6,SEQ:242'[0m
+[0;32mI (2626476) LORA_RX:    RSSI=-110 dBm | SNR=-11.0 dB | 20 bytes[0m
+[0;32mI (2631656) LORA_RX: ✅ 'ID:01,T:32.3,SEQ:243'[0m
+[0;32mI (2631656) LORA_RX:    RSSI=-112 dBm | SNR=-10.0 dB | 20 bytes[0m
+[0;32mI (2636836) LORA_RX: ✅ 'ID:01,T:32.0,SEQ:244'[0m
+[0;32mI (2636836) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2642016) LORA_RX: ✅ 'ID:01,T:31.7,SEQ:245'[0m
+[0;32mI (2642016) LORA_RX:    RSSI=-109 dBm | SNR=-10.8 dB | 20 bytes[0m
+[0;32mI (2647196) LORA_RX: ✅ 'ID:01,T:31.4,SEQ:246'[0m
+[0;32mI (2647196) LORA_RX:    RSSI=-109 dBm | SNR=-8.5 dB | 20 bytes[0m
+[0;32mI (2652376) LORA_RX: ✅ 'ID:01,T:31.1,SEQ:247'[0m
+[0;32mI (2652376) LORA_RX:    RSSI=-111 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (2657556) LORA_RX: ✅ 'ID:01,T:30.8,SEQ:248'[0m
+[0;32mI (2657556) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2662736) LORA_RX: ✅ 'ID:01,T:30.5,SEQ:249'[0m
+[0;32mI (2662736) LORA_RX:    RSSI=-112 dBm | SNR=-10.0 dB | 20 bytes[0m
+[0;32mI (2667916) LORA_RX: ✅ 'ID:01,T:30.2,SEQ:250'[0m
+[0;32mI (2667916) LORA_RX:    RSSI=-111 dBm | SNR=-9.5 dB | 20 bytes[0m
+[0;32mI (2673096) LORA_RX: ✅ 'ID:01,T:29.9,SEQ:251'[0m
+[0;32mI (2673096) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (2673096) LORA_RX: 📊 OK=440 | Perdidos=67 | Éxito=86.8%[0m
+[0;32mI (2678276) LORA_RX: ✅ 'ID:01,T:29.6,SEQ:252'[0m
+[0;32mI (2678276) LORA_RX:    RSSI=-110 dBm | SNR=-10.2 dB | 20 bytes[0m
+[0;32mI (2683456) LORA_RX: ✅ 'ID:01,T:29.3,SEQ:253'[0m
+[0;32mI (2683456) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2688636) LORA_RX: ✅ 'ID:01,T:29.0,SEQ:254'[0m
+[0;32mI (2688636) LORA_RX:    RSSI=-109 dBm | SNR=-10.5 dB | 20 bytes[0m
+[0;32mI (2693816) LORA_RX: ✅ 'ID:01,T:28.7,SEQ:255'[0m
+[0;32mI (2693816) LORA_RX:    RSSI=-110 dBm | SNR=-11.2 dB | 20 bytes[0m
+[0;32mI (2704176) LORA_RX: ✅ 'ID:01,T:28.1,SEQ:1'[0m
+[0;32mI (2704176) LORA_RX:    RSSI=-109 dBm | SNR=-11.0 dB | 18 bytes[0m
+[0;32mI (2709356) LORA_RX: ✅ 'ID:01,T:27.8,SEQ:2'[0m
+[0;32mI (2709356) LORA_RX:    RSSI=-108 dBm | SNR=-10.0 dB | 18 bytes[0m
+[0;32mI (2714536) LORA_RX: ✅ 'ID:01,T:27.5,SEQ:3'[0m
+[0;32mI (2714536) LORA_RX:    RSSI=-108 dBm | SNR=-11.2 dB | 18 bytes[0m
+[0;32mI (2719716) LORA_RX: ✅ 'ID:01,T:27.2,SEQ:4'[0m
+[0;32mI (2719716) LORA_RX:    RSSI=-106 dBm | SNR=-9.5 dB | 18 bytes[0m
+[0;32mI (2724896) LORA_RX: ✅ 'ID:01,T:26.9,SEQ:5'[0m
+[0;32mI (2724896) LORA_RX:    RSSI=-107 dBm | SNR=-9.8 dB | 18 bytes[0m

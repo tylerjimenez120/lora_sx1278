@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "sx1278.c"
+        "lora_rx.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        freertos
+        esp_common
+        log
+        spi_flash
+)
